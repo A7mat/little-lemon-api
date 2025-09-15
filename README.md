@@ -1,4 +1,4 @@
-# 🍋 Little Lemon Restaurant - Backend API
+# Backend API
 
 A **Django REST Framework (DRF)** backend API for the **Little Lemon Restaurant** project. This API enables customers to browse food items, view the item of the day, and place orders. Managers can manage menu items and orders, while delivery crew members can view and update assigned deliveries.
 
@@ -36,7 +36,7 @@ A **Django REST Framework (DRF)** backend API for the **Little Lemon Restaurant*
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/little-lemon-api.git
+git clone https://github.com/A7mat/DRF-api-practice.git
 cd little-lemon-api
 ```
 
